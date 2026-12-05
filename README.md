@@ -38,8 +38,8 @@
     <img src="https://img.shields.io/badge/CV-Download_PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" />
   </a>
   &nbsp;
-  <a href="mailto:bhagikaru2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-bhagikaru2003@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:2003zerokali@gmail.com">
+    <img src="https://img.shields.io/badge/Email-2003zerokali@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -518,8 +518,8 @@ Whether you want to discuss AI research, systems programming, open-source initia
 <table align="center">
   <tr>
     <td align="center">
-      <a href="mailto:bhagikaru2003@gmail.com">
-        <img src="https://img.shields.io/badge/Email-bhagikaru2003@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <a href="mailto:2003zerokali@gmail.com">
+        <img src="https://img.shields.io/badge/Email-2003zerokali@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
       </a>
     </td>
     <td align="center">
