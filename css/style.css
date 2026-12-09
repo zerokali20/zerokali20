@@ -1062,7 +1062,8 @@ section {
   object-fit: cover;
 }
 
-.comp-gallery.cert-fit img {
+.comp-gallery.cert-fit img,
+.comp-gallery-slide.cert-fit img {
   object-fit: contain;
   background: var(--bg-subtle);
   padding: 4px;
