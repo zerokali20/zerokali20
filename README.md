@@ -8,7 +8,6 @@
 <p align="center">
   <em>"All models are wrong, but some are useful!"</em> &nbsp;•&nbsp; <em>"Sometimes it takes a mistake to learn from it."</em>
 </p>
-
 <p align="center">
   📍 <strong>07.2537° N, 80.5922° E · Peradeniya / Mirigama, Sri Lanka</strong> &nbsp;|&nbsp; 🟢 <strong>BUILDING · Computer Engineering, UoP</strong>
 </p>
