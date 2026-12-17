@@ -1069,6 +1069,25 @@ section {
   padding: 4px;
 }
 
+/* Paired slide: two portrait images side by side, fitted inside the same box */
+.comp-gallery-slide.pair {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 6px;
+  background: var(--bg-subtle);
+}
+
+.comp-gallery-slide.pair img {
+  flex: 0 1 auto;
+  width: auto;
+  max-width: calc(50% - 5px);
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+
 .gallery-nav-btn {
   position: absolute;
   top: 50%;
